@@ -126,10 +126,6 @@ The application uses the following main tables:
 - `songs` - Song metadata with audio features (tempo, energy, danceability, etc.)
 - `similarsongs` - Pre-computed song similarity scores
 
-## Screenshots
-
-*Coming soon*
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -138,3 +134,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - Song data sourced from Spotify audio features
 - Event data aggregated from public concert listings
+- This project could not have been completed without the contributions of my wonderful group members
